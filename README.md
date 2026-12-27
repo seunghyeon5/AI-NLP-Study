@@ -1,1 +1,50 @@
-# AI-NLP-Study
+# AI & NLP Study
+
+AI 및 자연어 처리 교육과정에서 학습한 이론과 실습 내용을 정리하는 Repository입니다.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![AI-NLP](https://img.shields.io/badge/AI--NLP-6B46C1?style=flat-square)
+
+## 📌 학습 목적
+
+- 강의 내용 정리 및 복습
+- 실습 코드와 실행 결과 기록
+- 자연어 처리 관련 기술 및 개념 이해
+
+## 📚 학습 목차
+
+### 01. Python
+
+| No. | 학습 주제 |
+|:---:|---|
+| 01 | [문자열 (String)](./01-Python/01-string.md) |
+| 02 | [리스트와 튜플 (List & Tuple)](./01-Python/02-list-and-tuple.md) |
+
+## 📂 Repository Structure
+
+```text
+AI-NLP-Study/
+├── README.md
+└── 01-Python/
+    ├── 01-string.md
+    └── 02-list-and-tuple.md
+
+
+```
+
+## 📝 학습 기록
+
+| 날짜 | 분류 | 학습 내용 |
+|---|---|---|
+| 2026.12.27 | Python | 문자열, 리스트, 튜플 |
+
+## 📖 학습 기록 방식
+
+각 학습 주제는 다음과 같은 형식으로 정리합니다.
+
+- 핵심 개념 및 이론
+- 코드 예제
+- 실행 결과
+- 실습 내용
+- 주요 학습 내용 요약
