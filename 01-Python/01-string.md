@@ -132,6 +132,19 @@ print(line.count("n"))
 print(line.strip().endswith("."))
 ```
 
+**실행 결과**
+
+```text
+'The Transformer   changed NLP.'
+['the', 'transformer', 'changed', 'nlp.']
+['The', 'Transformer', 'changed', 'NLP.']
+['', '', 'The', 'Transformer', '', '', 'changed', 'NLP.\n']
+2026-11-12
+28
+2
+True
+```
+
 ### split()과 split(" ")의 차이
 
 | 구분         | 특징                                                   |
@@ -177,6 +190,17 @@ print(text[:3], text[4:7], text[-4:])
 print(text[100:])
 print(text[::2])
 print(text[::-1])
+```
+
+**실행 결과**
+
+```text
+자
+다
+자연어 처리는 재미있다
+
+자어처는재있
+다있미재 는리처 어연자
 ```
 
 > 인덱싱은 범위를 벗어나면 `IndexError`가 발생하지만, 슬라이싱은 범위를 벗어나더라도 존재하는 범위만 반환한다.
@@ -328,6 +352,8 @@ Hi, 안녕하세요!
 print("C:\\data\\new")
 print(r"C:\data\new")
 ```
+
+**실행 결과**
 
 ```text
 C:\data\new

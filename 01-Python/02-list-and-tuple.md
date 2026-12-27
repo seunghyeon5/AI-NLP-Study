@@ -177,6 +177,17 @@ print("90점 이상이 하나라도 있는가(any) :", any(s >= 90 for s in scor
 print("모두 60점 이상인가(all) :", all(s >= 60 for s in scores))
 ```
 
+**실행 결과**
+
+```text
+최솟값(min) : 64
+최댓값(max) : 95
+합계(sum) : 319
+평균 : 79.75
+90점 이상이 하나라도 있는가(any) : True
+모두 60점 이상인가(all) : True
+```
+
 ---
 
 ## 6. 리스트 메서드
