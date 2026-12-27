@@ -281,6 +281,18 @@ for ch in string:
     print(ch, num, chr(num))
 ```
 
+**실행 결과**
+
+```text
+True
+안 50504 안
+녕 45397 녕
+하 54616 하
+세 49464 세
+요 50836 요
+? 63 ?
+```
+
 Python 3에서는 `u` 접두사가 없어도 동일하게 유니코드로 처리된다.
 
 ### 인코딩과 디코딩
@@ -293,6 +305,13 @@ b = s.encode("utf-8")
 
 print(b)
 print(b.decode("utf-8"))
+```
+
+**실행 결과**
+
+```text
+b'Hi, \xec\x95\x88\xeb\x85\x95\xed\x95\x98\xec\x84\xb8\xec\x9a\x94!'
+Hi, 안녕하세요!
 ```
 
 > 바이트 리터럴 `b"..."`에는 ASCII 범위를 벗어난 문자를 직접 입력할 수 없다.
@@ -308,6 +327,11 @@ print(b.decode("utf-8"))
 ```python
 print("C:\\data\\new")
 print(r"C:\data\new")
+```
+
+```text
+C:\data\new
+C:\data\new
 ```
 
 `rf`, `fr`, `rb`, `br`과 같이 일부 접두사는 조합하여 사용할 수 있다.
