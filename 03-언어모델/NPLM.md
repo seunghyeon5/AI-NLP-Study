@@ -2,7 +2,7 @@
 
 단어를 **밀집 벡터(Dense Vector)** 로 바꿔서 다룬다. 앞선 N-1개 단어의 벡터를 입력받아 다음 단어의 확률 분포를 신경망으로 예측한다.
 
-![NPLM 구조](image.png)
+<img src="../03-언어모델/image/image.png" alt="NPLM 구조" width="70%">
 
 그림은 **아래에서 위로** 읽는다.
 
@@ -25,12 +25,12 @@
 1. 일반적인 확률적 정의에 따른 수식
 
 <p align="center">
-  <img src="image-1.png" alt="Perplexity의 일반적인 정의" width="50%">
+  <img src="../03-언어모델/image/image-1.png" alt="Perplexity의 일반적인 정의" width="50%">
 </p>
 
 2. 앞의 두 단어를 문맥으로 사용하는 경우의 수식 (trigram 또는 같은 문맥 범위의 NPLM)
  <p align="center">
-   <img src="image-2.png" alt="앞의 두 단어를 조건으로 하는 Perplexity" width="50%">
+   <img src="../03-언어모델/image/image-2.png" alt="앞의 두 단어를 조건으로 하는 Perplexity" width="50%">
  </p>
 
 여기서 T는 평가할 토큰의 수, w*t는 t번째 정답 토큰이며, w*{<t}는 그 앞의 모든 토큰을 뜻한다.
