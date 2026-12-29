@@ -21,14 +21,24 @@ AI 및 자연어 처리 교육과정에서 학습한 이론과 실습 내용을 
 | 01 | [문자열 (String)](./01-Python/01-string.md) |
 | 02 | [리스트와 튜플 (List & Tuple)](./01-Python/02-list-and-tuple.md) |
 
+### 03. 언어 모델
+
+| No. | 학습 주제 |
+|:---:|---|
+| 01 | [분포 가설과 언어 모델](./03-언어모델/분포가설과언어모델.md) |
+| 02 | [N-gram 언어 모델](./03-언어모델/N-gram.md) |
+
 ## 📂 Repository Structure
 
 ```text
 AI-NLP-Study/
 ├── README.md
-└── 01-Python/
-    ├── 01-string.md
-    └── 02-list-and-tuple.md
+├── 01-Python/
+│   ├── 01-string.md
+│   └── 02-list-and-tuple.md
+└── 03-언어모델/
+    ├── 분포가설과언어모델.md
+    └── N-gram.md
 
 
 ```
@@ -38,6 +48,7 @@ AI-NLP-Study/
 | 날짜 | 분류 | 학습 내용 |
 |---|---|---|
 | 2026.12.27 | Python | 문자열, 리스트, 튜플 |
+| 2026.12.29 | 언어 모델 | 분포 가설, 조건부 확률, N-gram |
 
 ## 📖 학습 기록 방식
 
